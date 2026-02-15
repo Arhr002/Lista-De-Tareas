@@ -1,0 +1,19 @@
+{
+  "notas": [
+    {
+      "id": "26e2",
+      "text": "Nota editada",
+      "completed": false
+    },
+    {
+      "id": "6c37",
+      "text": "Hacer Ejercicio",
+      "completed": false
+    },
+    {
+      "id": "ff7d",
+      "text": "Adición de notas",
+      "completed": false
+    }
+  ]
+}
